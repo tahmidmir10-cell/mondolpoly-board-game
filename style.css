@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #172033;
+  color: white;
+  text-align: center;
+}
+
+#app {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #f4c76b;
+}
+
+p {
+  color: #d5dbea;
+}
