@@ -1,0 +1,23 @@
+ফরিদপুর বোর্ড — অনলাইনে বন্ধুদের সঙ্গে খেলার সহজ নির্দেশনা
+
+এই গেমটি আলাদা আলাদা ফোন/ল্যাপটপে খেলতে হলে একবার Public Hosting-এ তুলতে হবে। ZIP খুললেই Public Website চালু হয় না।
+
+একবারের সেটআপ:
+১) ZIP Extract করো।
+২) https://github.com/new এ গিয়ে একটি Repository বানাও।
+৩) Extract করা faridpur-board-game ফোল্ডারের ভেতরের সব ফাইল GitHub Repository-র মূল জায়গায় Upload করো। render.yaml যেন একদম প্রথম স্তরে থাকে।
+৪) https://dashboard.render.com/ খুলে GitHub Connect করো।
+৫) New → Blueprint নির্বাচন করে ওই Repository Connect করো।
+৬) render.yaml-এর সেটিংস দেখে Apply/Deploy চাপো।
+৭) Deploy শেষ হলে Render যে https://....onrender.com লিংক দেবে সেটিই সবার Game Link।
+
+খেলার নিয়ম:
+• একজন লিংক খুলে নাম লিখে নতুন রুম তৈরি করবে।
+• সে Invite Link বা ৬ অক্ষরের Room Code বন্ধুদের পাঠাবে।
+• প্রত্যেকে নিজের ডিভাইসে একই লিংক খুলে নিজের নাম ও Room Code দিয়ে Join করবে।
+• সবাই ঢুকলে Host খেলা শুরু করবে।
+
+খেয়াল রাখবে:
+• সবার জন্য একই Public URL ব্যবহার করতে হবে। localhost:3000 অন্য বাসার বন্ধুর ফোনে কাজ করবে না।
+• Free Hosting-এ সার্ভার ঘুমিয়ে পড়তে বা Restart হতে পারে; তখন চলমান Room/Match মুছে যেতে পারে। এই সংস্করণে স্থায়ী Game Save নেই।
+• ZIP-এর ভেতরে README.md-তে বিস্তারিত নির্দেশনা আছে।
